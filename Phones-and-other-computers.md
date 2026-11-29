@@ -1,5 +1,3 @@
-**(1.5)** Not in an installer yet.
-
 A phone or another computer on your home network can follow what the shop is doing, answer what it asks, and, if you
 allow it, hand in commissions. It works only on the same Wi-Fi, and nothing goes through a server.
 

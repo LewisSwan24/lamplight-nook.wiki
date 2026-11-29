@@ -12,7 +12,7 @@ Save it without macros first.
 
 ## Connections
 
-Settings → Work → Connections lists what you have connected:
+The notebook's Connections page lists what you have connected:
 
 - **A synced folder** (OneDrive, Dropbox and the like): the staff can read from it, and save into a folder of their own
   inside it.
@@ -21,6 +21,6 @@ Settings → Work → Connections lists what you have connected:
 
 Each connection says what it can do. You tick the connections a commission may use on its slip, one commission at a
 time. Anything that changes something outside always asks first, and is written down; recent actions can be undone
-from Settings. "Pause all connections" turns every one off at once.
+from the notebook's Outside actions page. "Pause all connections" in Settings → Work turns every one off at once.
 
 Only the shop's own documents and mail drafts open with a click; anything else is shown in its folder.

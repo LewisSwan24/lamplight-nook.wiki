@@ -5,9 +5,12 @@
 - [[Commissions]]
 - [[Spending and limits]]
 - [[Files and connections]]
-- [[Phones and other computers]] (1.5)
-- [[Sharing and postcards]] (1.5)
+- [[Phones and other computers]]
+- [[Sharing and postcards]]
+- [[The shop and the town]]
 - [[Privacy]]
+- [[Coming in 2.0]]
 - [[中文说明]]
 
-[Source and builds](https://github.com/LewisSwan24/lamplight-nook)
+[Source code](https://github.com/LewisSwan24/lamplight-nook) ·
+[Releases](https://github.com/LewisSwan24/lamplight-nook/releases)

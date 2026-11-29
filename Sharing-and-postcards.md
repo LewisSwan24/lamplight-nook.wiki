@@ -1,5 +1,3 @@
-**(1.5)** Not in an installer yet.
-
 ## Share a work
 
 "Share" on the works shelf offers the format that suits the work first:

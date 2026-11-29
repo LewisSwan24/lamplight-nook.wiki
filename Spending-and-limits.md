@@ -8,7 +8,7 @@ than you allowed.
 | Per round | The commission slip, and Settings → Work | $1, $3 (default), $5, $10, or none |
 | Per month, for the whole shop | Settings → Work | $10, $20 (default), $50, $100, or none |
 | Per project | The project board | Set per project |
-| Per person **(1.5)** | Settings → Work → Phones and other computers | None, $1, $2, $5 or $10 a month, for a device that may hand in commissions |
+| Per person | Settings → Work → Phones and other computers | None, $1, $2, $5 or $10 a month, for a device that may hand in commissions |
 
 Before a round starts, the shop checks that every limit that applies has room left. If one has none, the round does not
 start, and a card says which limit it was. A round that reaches its limit part-way stops and asks; what it made so far
@@ -17,7 +17,7 @@ is kept.
 ## What it cost
 
 - Each result card says what that round cost.
-- Settings → Work → Spending shows this month so far, and "Month by month" opens the ledger. **(1.5)** When someone
+- Settings → Work → Spending shows this month so far, and "Month by month" opens the ledger. When someone
   other than you spent in a month, the month splits into one line per person: "At the computer" for you, each paired
   device by name, and "A removed device" for one since removed.
 - The notebook keeps a ledger of the month as well.

@@ -1,3 +1,5 @@
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-phones-phone-dark.webp"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-phones-phone-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-phones-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-phones-light.webp" width="880" alt="Phones and other computers. Following the shop from a phone, and letting others hand in work."></picture>
+
 A phone or another computer on your home network can follow what the shop is doing, answer what it asks, and, if you
 allow it, hand in commissions. It works only on the same Wi-Fi, and nothing goes through a server.
 

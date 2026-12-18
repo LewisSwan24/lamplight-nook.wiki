@@ -1,3 +1,5 @@
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-privacy-phone-dark.webp"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-privacy-phone-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-privacy-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-privacy-light.webp" width="880" alt="Privacy. What stays on your computer and what goes out."></picture>
+
 Lamplight Nook collects none of your data: no analytics, no ads, and no servers of ours. Your settings, keys and work
 stay on your computer. The full note is in the app, under Settings → About → Privacy.
 

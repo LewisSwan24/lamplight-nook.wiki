@@ -1,3 +1,5 @@
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-files-phone-dark.webp"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-files-phone-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-files-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-files-light.webp" width="880" alt="Files and connections. Handing over files, Office files and PDFs, folder, calendar and email drafts."></picture>
+
 ## Handing over files
 
 Drop files on the counter or on the commission slip, or use "Hand over files". The staff work on copies in the

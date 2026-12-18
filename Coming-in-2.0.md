@@ -1,3 +1,5 @@
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-next-phone-dark.webp"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-next-phone-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-next-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/lamplight-nook/images/top-next-light.webp" width="880" alt="Coming in 2.0. What is being built now and is not in an installer yet."></picture>
+
 Version 2.0, "a year in the town", is in development on the `release-2.0` branch. Nothing on this page is in an
 installer yet, and details may still change. The full list is under "Unreleased" in
 [CHANGELOG.md](https://github.com/LewisSwan24/lamplight-nook/blob/release-2.0/CHANGELOG.md).
